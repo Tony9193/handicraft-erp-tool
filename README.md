@@ -1,4 +1,4 @@
-# 手工艺者出单 ERP
+<img width="2500" height="1421" alt="屏幕截图 2026-06-20 003620" src="https://github.com/user-attachments/assets/3ea25fb6-beba-45c2-bbae-23f58defa10c" /><img width="2500" height="1421" alt="屏幕截图 2026-06-20 003620" src="https://github.com/user-attachments/assets/5d9446c2-5946-4d62-9f83-a501f9745060" /># 手工艺者出单 ERP
 
 这是一个面向手工艺创作者的出单与生产管理系统，帮助你把订单、物料、生产步骤和交付提醒串成一套可用的轻量 ERP 流程。
 
@@ -78,9 +78,16 @@ python scripts/import_sample_csv.py
 - 前端：原生 HTML/CSS/JavaScript、ECharts
 - CLI：Typer、Rich
 
-## 贡献指南
+## 项目图片
 
-如需参与开发，请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+
+<img width="2520" height="1396" alt="屏幕截图 2026-06-20 003550" src="https://github.com/user-attachments/assets/a3aa08aa-bfd1-481c-8b8c-de503c0691ef" />
+<img width="2507" height="1395" alt="屏幕截图 2026-06-20 003543" src="https://github.com/user-attachments/assets/0add4181-1bf3-4573-94ba-4be932a2e125" />
+<img width="2511" height="1394" alt="屏幕截图 2026-06-20 003536" src="https://github.com/user-attachments/assets/50c714a0-b0de-410e-8107-713eff13025e" />
+<img width="2521" height="1410" alt="屏幕截图 2026-06-20 003531" src="https://github.com/user-attachments/assets/8946e7d6-379f-4d02-bbc1-8ff2a3cfa790" />
+<img width="2515" height="1410" alt="屏幕截图 2026-06-20 003516" src="https://github.com/user-attachments/assets/c56d7aca-b213-4d82-8392-254bea9a52e3" />
+
 
 ## 许可证
 
