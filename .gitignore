@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local runtime data
+*.log
+*.tmp
+*.bak
+*.sqlite3
+*.db
+*.db-journal
+.env
+.env.*
+
+# Frontend dependencies
+node_modules/
+.parcel-cache/
+.cache/
+
+# Project-specific generated files
+backend/crafter_erp.db
+backend/.pytest_cache/
