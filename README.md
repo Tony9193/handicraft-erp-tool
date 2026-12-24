@@ -91,4 +91,4 @@ python scripts/import_sample_csv.py
 
 ## 许可证
 
-本项目采用 MIT 许可证，详情见 [LICENSE](LICENSE)。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`），详情见 [LICENSE](LICENSE)。
